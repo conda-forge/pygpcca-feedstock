@@ -1,6 +1,6 @@
 context:
   name: pygpcca
-  version: "1.1.0"
+  version: "1.1.1"
 
 package:
   name: ${{ name|lower }}
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: d537851aa18687e40a153639587458597bac0d0f070cf094d25ca4251e3d0022
+  sha256: c1f91a6a68db823e352e8c0c8dee070d86efd008523a0f34ed9c4bf02097be23
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
